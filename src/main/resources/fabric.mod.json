@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "simple-life",
+	"version": "${version}",
+	"name": "Simple Life",
+	"description": "Trying to enhance the feeling of a simple Life in Minecraft",
+	"authors": [
+		"Antaner"
+	],
+	"contact": {
+		"homepage": "https://youtube.com/antaner",
+		"sources": "https://github.com/Antaner/SimpleLife"
+	},
+	"license": "MIT",
+	"icon": "assets/simple-life/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.antaner.simplelife.SimpleLife"
+		],
+		"fabric-datagen": [
+			"net.antaner.simplelife.SimpleLifeDataGenerator"
+		],
+		"client": [
+			"net.antaner.simplelife.SimpleLifeClient"
+		]
+	},
+	"mixins": [
+		"simple-life.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

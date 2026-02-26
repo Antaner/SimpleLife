@@ -1,5 +1,7 @@
 package net.antaner.simplelife;
 
+import net.antaner.simplelife.block.ModBlocks;
+import net.antaner.simplelife.item.ModItemGroups;
 import net.antaner.simplelife.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -12,6 +14,9 @@ public class SimpleLife implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ModItemGroups.registerItemGroups();
+
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 }

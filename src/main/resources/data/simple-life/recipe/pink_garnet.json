@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "simple-life:pink_garnet_block"
+
+  ],
+  "result": {
+    "count": 9,
+    "id": "simple-life:pink_garnet"
+  }
+}

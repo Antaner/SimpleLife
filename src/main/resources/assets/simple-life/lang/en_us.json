@@ -1,4 +1,9 @@
 {
   "item.simple-life.pink_garnet": "Pink Garnet",
-  "item.simple-life.raw_pink_garnet": "Raw Pink Garnet"
+  "item.simple-life.raw_pink_garnet": "Raw Pink Garnet",
+
+  "item.simple-life.pink_garnet_block": "Block of Pink Garnet",
+
+  "itemgroup.simple-life.pink_garnet_items": "Pink Garnet Items",
+  "itemgroup.simple-life.pink_garnet_blocks": "Pink Garnet Blocks"
 }
